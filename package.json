@@ -1,0 +1,11 @@
+{
+  "name": "j2-template-previewer",
+  "private": true,
+  "scripts": {
+    "build": "node .github/scripts/build-pages.mjs",
+    "test": "npm run build && node --test .github/tests/template-preview.test.mjs"
+  },
+  "dependencies": {
+    "nunjucks": "3.2.4"
+  }
+}

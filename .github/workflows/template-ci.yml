@@ -23,4 +23,5 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: "24"
-      - run: node --test .github/tests/template-preview.test.mjs
+      - run: npm ci --ignore-scripts
+      - run: npm test
