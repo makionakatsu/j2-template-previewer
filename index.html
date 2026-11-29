@@ -1,5 +1,5 @@
 <!-- index.html : Jinja2(.j2)プレビュー／比較クライアント
-     * NunJucks (Jinja2互換) を CDN 読込 → ブラウザ単体でレンダリング
+     * 同梱のNunjucks (Jinja2互換) でブラウザ単体でレンダリング
      * HTML + CSS + JS のみ。サーバ不要。
 -->
 <!doctype html>
@@ -7,7 +7,7 @@
 <head>
   <meta charset="utf-8" />
   <title>J2 Template Previewer</title>
-  <script src="https://cdn.jsdelivr.net/npm/nunjucks@3.2.4/browser/nunjucks.min.js"></script>
+  <script src="./vendor/nunjucks.min.js"></script>
   <link rel="stylesheet" href="./template_checker.css">
 </head>
 <body>
